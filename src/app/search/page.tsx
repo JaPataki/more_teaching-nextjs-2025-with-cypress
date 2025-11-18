@@ -16,7 +16,7 @@ export default function Home({
     const { data: { authors, songs, albums } = {} } = useApi<SearchResults>(`/api/search/${q}`);
 
     if (!q) {
-        return <div>No Search query</div>;
+        return <div data-cy='noq'>No Search query</div>;
     }
 
     return (
